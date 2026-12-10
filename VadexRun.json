@@ -1,0 +1,9 @@
+{
+    "buildCommand": "make all",
+    "runCommand": "make run",
+    "targetExe": "Main.exe",
+    "workingDir": ".",
+    "autoRebuildOnSave": false,
+    "enableExeOverlay": true,
+    "livePreviewPort": 5501
+}
