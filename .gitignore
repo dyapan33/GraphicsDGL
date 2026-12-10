@@ -1,0 +1,9 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+*.out
+Main
+
+# ImGui runtime state
+imgui.ini
