@@ -1,0 +1,3 @@
+[submodule "StylingGuide"]
+	path = StylingGuide
+	url = https://github.com/dyapan33/StylingGuide.git
